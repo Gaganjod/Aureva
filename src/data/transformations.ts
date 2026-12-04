@@ -1,0 +1,70 @@
+import { AITransformationPreset } from '../types';
+
+export const AI_TRANSFORMATIONS: AITransformationPreset[] = [
+  {
+    id: 'penthouse-warm-minimalism',
+    indexNumber: '01',
+    title: 'Raw Concrete Shell → Deccan Warm Minimalism',
+    styleName: 'Deccan Warm Minimalism',
+    roomType: 'Open-Plan Penthouse Living',
+    locationContext: 'Worli / Malabar Hill Canopy Orientation',
+    beforeImage: '/images/ai-before-1.jpg',
+    afterImage: '/images/ai-after-1.jpg',
+    beforeCaption: 'Before · Unfinished Concrete Shell',
+    afterCaption: 'After · Deccan Warm Minimalism',
+    architecturalNotes:
+      'Preserving the full perimeter steel glazing and structural concrete columns, AUREVA replaces bare screed with oiled wide-plank Burma teak, layers breathable chuna limewash across ceiling and walls, and anchors the seating plane around a monolithic travertine plinth.',
+    materialSpecs: [
+      { element: 'Flooring Plane', specification: 'Wide-plank reclaimed Burma teak, matte linseed' },
+      { element: 'Wall & Ceiling', specification: '3-coat hand-troweled Jodhpur chuna limewash' },
+      { element: 'Centerpiece', specification: 'Honed Roman vein-cut travertine monolith table' },
+      { element: 'Upholstery & Accents', specification: 'Unbleached Belgian linen + aged brass luminaire' },
+    ],
+    lightingCalibration: 'Solar Azimuth 245° · Warm Afternoon Bounce (2850K)',
+    estimatedLeadTime: '14–18 Weeks Execution',
+  },
+  {
+    id: 'dated-suite-kyoto-nordic',
+    indexNumber: '02',
+    title: 'Bare Apartment Bedroom → Kyoto-Nordic Travertine',
+    styleName: 'Kyoto-Nordic Travertine',
+    roomType: 'Primary Bedroom Sanctuary',
+    locationContext: 'Urban High-Rise East Terrace',
+    beforeImage: '/images/ai-before-2.jpg',
+    afterImage: '/images/ai-after-2.jpg',
+    beforeCaption: 'Before · Dated Drywall & Carpet',
+    afterCaption: 'After · Kyoto-Nordic Travertine',
+    architecturalNotes:
+      'Keeping the original sliding terrace glazing and pocket alcove intact, synthetic wallboard and worn carpet give way to acoustic fluted walnut millwork, smoked oak boards, travertine plinths, and translucent alabaster sconces.',
+    materialSpecs: [
+      { element: 'Acoustic Headwall', specification: 'Vertical fluted smoked walnut slats on black felt' },
+      { element: 'Side Surfaces', specification: 'Natural raw lime plaster in Warm Bone (#EFECE4)' },
+      { element: 'Flooring & Textile', specification: 'Wire-brushed European oak + hand-loomed wool' },
+      { element: 'Luminaire Pair', specification: 'Carved Spanish alabaster wall sconces (2400K)' },
+    ],
+    lightingCalibration: 'Filtered East Morning Glow · Linen Diffused (2700K)',
+    estimatedLeadTime: '8–10 Weeks Execution',
+  },
+  {
+    id: 'kitchen-olive-monolith',
+    indexNumber: '03',
+    title: 'Unfinished Kitchen Shell → Olive & Stone Atelier',
+    styleName: 'Olive & Travertine Atelier',
+    roomType: 'Architectural Entertaining Kitchen',
+    locationContext: 'Garden Courtyard Residence',
+    beforeImage: '/images/ai-before-3.jpg',
+    afterImage: '/images/ai-after-3.jpg',
+    beforeCaption: 'Before · Bare Screed Kitchen Shell',
+    afterCaption: 'After · Olive & Stone Atelier',
+    architecturalNotes:
+      'Framing the central courtyard casement window, AUREVA calibrates full-height matte olive joinery against a monolithic honed beige travertine island, warm limestone pavers, and unlacquered brass fixtures.',
+    materialSpecs: [
+      { element: 'Island Monolith', specification: 'Vein-matched Roman travertine waterfall block' },
+      { element: 'Millwork Joinery', specification: 'Micro-matte architectural lacquer in Deep Olive (#515B45)' },
+      { element: 'Hardware & Plumbing', specification: 'Hand-turned unlacquered satin brass bridge tap' },
+      { element: 'Threshold Floor', specification: 'Large-format honed Kota & limestone pavers' },
+    ],
+    lightingCalibration: 'Balanced North Garden Skylight · Warm Task Wash (2900K)',
+    estimatedLeadTime: '10–14 Weeks Execution',
+  },
+];
