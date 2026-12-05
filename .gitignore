@@ -11,6 +11,10 @@ dist-ssr/
 !.env.example
 .vercel
 
+# Personal documents kept locally
+Resume*.pdf
+GaganResume*.pdf
+
 # Logs & OS files
 *.log
 npm-debug.log*
